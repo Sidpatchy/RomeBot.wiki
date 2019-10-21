@@ -1,5 +1,11 @@
 You may want to compile one of my Discord bots for a number of reasons, the primary reason, perhaps, is to avoid having to install Python on the machine it will be run on. Either way, here is a small and rather undetailed guide on how to do that.
 
+I have made two videos on this one for advanced users and the other more beginner friendly
+
+**Video for beginners:** https://www.youtube.com/watch?v=hkkoQSetoNk
+
+**Video for advanced users:** https://www.youtube.com/watch?v=pUcDd_E7m7A
+
 **Windows:**
 
 **Step 1:**
