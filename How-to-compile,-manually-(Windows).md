@@ -8,13 +8,13 @@ I have made two videos on this one for advanced users and the other more beginne
 
 **Windows:**
 
-**Step 1:**
+## **Step 1:**
 Ensure you have the most recent supported version of Python installed. Currently, RomeBot uses, and is tested with, Python 3.7, as a result I recommend using the most recent version of 3.7.
 
-**Step 2:**
+## **Step 2:**
 Installing PyInstaller. You can use the command: 'pip install PyInstaller' or find it on PyPi if you don't trust me https://pypi.org/project/PyInstaller/
 
-**Step 3:**
+## **Step 3:**
 Modify the file 'RomeBot.py'
 
 The last line of my Discord bots will, for the foreseeable future, always be the line in which your bot token must be added.
@@ -25,15 +25,15 @@ Second, open RomeBot.py in any text editor, and replace the final line "bot.run(
 
 Then save the file and run it to make sure it works. If it does, congratulations, you are most of the way there.
 
-**Step 4:**
+## **Step 4:**
 I now recommend creating a separate directory (folder) and copying RomeBot.py to that.
 
 Next, open up the command prompt in that directory using the command "cd C:\Users\YOUR USER NAME\Documents\CompiledBot" this requires modification on your part and assumes the folder is called "CompiledBot"
 
-**Step 5:**
+## **Step 5:**
 Now, enter "pyinstaller -F RomeBot.py" into the command line. This will compile RomeBot.
 
-**Step 6:**
+## **Step 6:**
 Open up the folder titled 'dist' and double click RomeBot.exe to open it.
 
 Congratulations! You have successfully compiled RomeBot.
