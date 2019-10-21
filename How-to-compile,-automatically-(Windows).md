@@ -2,15 +2,15 @@ You may want to compile one of my Discord bots for a number of reasons, the prim
 
 Windows (automatic):
 
-**Step 1:**
+## **Step 1:**
 To get a bot token head over to https://discordapp.com/developers/applications and create a bot if you haven't done so already.
 
-**Step 2:**
+## **Step 2:**
 Open the file titled compiler.bat
 
-**Step 3:**
+## **Step 3:**
 The file will ask for a bot token, paste the exact token in by right-clicking or hitting Ctrl + V
 
-**Step 4:**
+## **Step 4:**
 Wait for the script to finish and then open RomeBot.exe. 
 Congratulations! You successfully compiled RomeBot
