@@ -1,11 +1,11 @@
 RomeBot is a fairly simple-to-use program. The hardest part, perhaps, is installing the required dependencies and setting the bot token.
 
 ## Step 0
-If it isn't already, we need to install python 3.7
+If it isn't already, we need to install python 3.8
 
-First we'll check if it is installed, open the command prompt and type python --version, if it lists a version that isn't 3.7.x we need to update it.
+First we'll check if it is installed, open the command prompt and type python --version, if it lists a version that isn't 3.8.x we need to update it.
 
-Head over to https://www.python.org/downloads/ and download the most recent 3.7 package. Next install it as you normally would but, **remember to tick the box that says add python to PATH before installing!** once the installation has finished you should also click, `disable PATH length limit`
+Head over to https://www.python.org/downloads/ and download the most recent 3.8 package. Next install it as you normally would but, **remember to tick the box that says add python to PATH before installing!** once the installation has finished you should also click, `disable PATH length limit`
 
 ## Step 1
 We first need to install RomeBot's dependencies, these are discord.py, asyncio, and datetime. Installing these is easy
