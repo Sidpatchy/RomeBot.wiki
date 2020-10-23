@@ -9,7 +9,7 @@ I have made two videos on this one for advanced users and the other more beginne
 **Windows:**
 
 ## **Step 1:**
-Ensure you have the most recent supported version of Python installed. Currently, RomeBot uses, and is tested with, Python 3.7, as a result I recommend using the most recent version of 3.7.
+Ensure you have the most recent supported version of Python installed. Currently, RomeBot always uses, and is tested with, the most recent version of Python, as a result I recommend using the most recent version.
 
 ## **Step 2:**
 Installing PyInstaller. You can use the command: 'pip install PyInstaller' or find it on PyPi if you don't trust me https://pypi.org/project/PyInstaller/
