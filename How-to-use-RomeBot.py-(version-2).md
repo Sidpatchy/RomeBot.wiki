@@ -14,7 +14,7 @@ Due to the number of Linux distributions I will only be including instructions f
 I don't know shit about MacOS so you're all on your own.
 
 ## Step 1
-We first need to install RomeBot's dependencies, these are discord.py, asyncio, and datetime. Installing these is easy
+We first need to install RomeBot's dependencies, these are discord.py, asyncio, datetime, and PyYAML. Installing these is easy
 
 First, open the command prompt (Windows) or terminal (Linux and MacOS) then run the following commands (replace pip with pip3 if running on Linux or MacOS):
 
