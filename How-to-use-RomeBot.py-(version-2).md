@@ -8,7 +8,7 @@ First we'll check if it is installed, open the command prompt and type python --
 Head over to https://www.python.org/downloads/ and download the most recent 3.8 package. Next install it as you normally would but, **remember to tick the box that says add python to PATH before installing!** once the installation has finished you should also click, `disable PATH length limit`
 
 Due to the number of Linux distributions I will only be including instructions for Arch-based distros and Debian-based distros:
-**Arch** Download [this package](https://www.archlinux.org/packages/extra/x86_64/python/) using pacman -S python
+**Arch** Download [this package](https://www.archlinux.org/packages/extra/x86_64/python/) using `sudo pacman -S python`
 **Debian** Follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-20-04-server) and select your Debian-based distro.
 
 I don't know shit about MacOS so you're all on your own.
