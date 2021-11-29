@@ -1,3 +1,8 @@
+# This guide applies to RomeBot v1.0 through v2.0.3
+Anything outside of the previously mentioned versions DO NOT apply.
+
+---
+
 You may want to compile one of my Discord bots for a number of reasons, the primary reason, perhaps, is to avoid having to install Python on the machine it will be run on. Either way, here is a small and rather undetailed guide on how to do that.
 
 Windows (automatic):
